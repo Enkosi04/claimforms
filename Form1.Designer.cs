@@ -71,14 +71,11 @@
             // button3
             // 
             this.button3.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.button3.BackgroundImage = global::claimforms.Properties.Resources.s1;
-            this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.button3.Location = new System.Drawing.Point(972, 297);
+            this.button3.Location = new System.Drawing.Point(998, 300);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(202, 36);
+            this.button3.Size = new System.Drawing.Size(231, 33);
             this.button3.TabIndex = 3;
-            this.button3.Text = "LOGIN  AS PROGRAM CORDINATOR";
+            this.button3.Text = "LOGIN AS PROGRAM COORDINATOR";
             this.button3.UseVisualStyleBackColor = false;
             this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
@@ -95,6 +92,7 @@
             this.Controls.Add(this.textBox1);
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
